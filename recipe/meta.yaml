@@ -1,5 +1,5 @@
 {% set name = "pipenv" %}
-{% set version = "2026.14.4" %}
+{% set version = "2026.14.5" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: 6a720c8c9bae1424bb33e4108d5b64744ba4e4ede5e47ec6b714a5c6e35cc0fb
+  sha256: b2479626f54df3816c37db2565f7ed3a9f614d770358ba8ccc1705386de716f1
 
 build:
   noarch: python
